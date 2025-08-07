@@ -1,0 +1,106 @@
+/* General */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fa;
+    margin: 20px;
+    color: #333;
+}
+
+h2 {
+    color: #004085;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+a {
+    text-decoration: none;
+    color: #007bff;
+    margin-right: 8px;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Formularios */
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="datetime-local"],
+select {
+    width: 300px;
+    padding: 7px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+/* Botones */
+button,
+input[type="submit"],
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    margin: 4px 2px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover,
+input[type="submit"]:hover,
+.btn:hover {
+    transform: scale(1.05);
+    color: white;
+}
+
+/* Botón por colores */
+.btn-info       { background-color: #29b6f6; color: white; }
+.btn-info:hover { background-color: #0288d1; }
+
+.btn-warning       { background-color: #ffb74d; color: white; }
+.btn-warning:hover { background-color: #f57c00; }
+
+.btn-danger       { background-color: #e57373; color: white; }
+.btn-danger:hover { background-color: #d32f2f; }
+
+.btn-primary       { background-color: #4caf50; color: white; }
+.btn-primary:hover { background-color: #388e3c; }
+
+.btn-success       { background-color: #4CAF50; color: white; }
+.btn-success:hover { background-color: #388E3C; }
+
+.btn-secondary       { background-color: #9E9E9E; color: white; }
+.btn-secondary:hover { background-color: #757575; }
+
+
